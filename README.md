@@ -187,6 +187,7 @@ Please don't be offended if your important link was initially left out, just do 
 * [vscode-ddev](https://github.com/SimonSiefke/vscode-ddev) (vscode ddev integration)
 * [DDEV Drupal Template With Attached VSCode](https://github.com/webksde/ddev-vscode-devcontainer-drupal-template): "Initialize a ready-to-code Drupal 9/10 CMS DDEV based development container, equipped with preinstalled top-tier development modules, configurations, and an attached VS Code instance. Unlock the full potential of Drupal development by leveraging best-practice Drupal VS-Code extensions within the VS Code environment."
 * [Drainpipe](https://github.com/lullabot/drainpipe) and [Drainpipe Dev](https://github.com/lullabot/drainpipe-dev): Drainpipe is a composer package which provides a number of build tool helpers for a Drupal site, including several DDEV integrations for local development and CI testing (includes selenium + chrome + firefox testing).
+* [Localhost Manager](https://github.com/rupertgermann/localhost-manager): Open-source (MIT) app that lists DDEV projects on macOS 14 or later. Select a project to open its site or folder, launch your editor, or take a database snapshot. It also manages other local development services and Docker containers.
 
 ## Support Resources
 
